@@ -4,62 +4,41 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>David Ely</title>
-
-    <style>
-        body {
-            max-width: 650px;
-            margin: 50px auto;
-            padding: 0 20px;
-            font-family: Georgia, "Times New Roman", serif;
-            font-size: 17px;
-            line-height: 1.5;
-            color: #111;
-            background: #fff;
-        }
-
-        h1 {
-            font-size: 28px;
-            margin-bottom: 24px;
-        }
-
-        h2 {
-            font-size: 20px;
-            margin-top: 45px;
-        }
-
-        a {
-            color: #0000cc;
-        }
-
-        li {
-            margin-bottom: 10px;
-        }
-    </style>
+    <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-    <h1>David Ely</h1>
+    <header>
+        <h1>David Ely</h1>
+        <nav aria-label="Main navigation">
+            <a href="writing/">writing</a>
+            <a href="links/">links</a>
+            <a href="projects/">projects</a>
+            <a href="photos/">photos</a>
+        </nav>
+    </header>
 
-    <p>
-        I work on energy infrastructure and write about engineering,
-        technology, investing, and the future.
-    </p>
+    <main>
+        <p class="lede">
+            I work on energy infrastructure and write about engineering,
+            technology, investing, and the future.
+        </p>
 
-    <p>
-        <a href="#">Email</a> |
-        <a href="#">LinkedIn</a> |
-        <a href="#">X</a>
-    </p>
+        <p>
+            This site is intentionally plain: fast pages, real links, no framework,
+            and easy files to edit.
+        </p>
 
-    <h2>Essays</h2>
+        <h2>Directory</h2>
+        <ul class="directory">
+            <li><a href="writing/">writing</a> — essays and notes.</li>
+            <li><a href="links/">links</a> — useful references and recommendations.</li>
+            <li><a href="projects/">projects</a> — things I am building or have built.</li>
+            <li><a href="photos/">photos</a> — image galleries and snapshots.</li>
+        </ul>
 
-    <ul>
-        <li>
-            <a href="#">The Application Layer Is the Product</a>
-        </li>
-        <li>
-            <a href="#">Municipal Intelligence as Infrastructure</a>
-        </li>
-    </ul>
+        <p class="help">
+            To add a page, make a new folder with an <code>index.html</code> file and link it from this directory.
+        </p>
+    </main>
 </body>
 </html>
