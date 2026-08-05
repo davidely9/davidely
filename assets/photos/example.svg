@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="600" viewBox="0 0 900 600" role="img" aria-labelledby="title desc">
+  <title id="title">Simple placeholder landscape</title>
+  <desc id="desc">A simple placeholder landscape with sky, sun, hills, and ground.</desc>
+  <rect width="900" height="600" fill="#f6f0df"/>
+  <circle cx="690" cy="150" r="55" fill="#d8a635"/>
+  <path d="M0 405 L230 210 L430 405 Z" fill="#9aa982"/>
+  <path d="M250 405 L540 175 L900 405 Z" fill="#737f63"/>
+  <rect y="405" width="900" height="195" fill="#c8b88a"/>
+</svg>
